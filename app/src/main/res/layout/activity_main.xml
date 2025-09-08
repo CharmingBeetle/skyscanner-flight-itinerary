@@ -9,6 +9,7 @@
     tools:context=".MainActivity">
 
     <!-- Flight Information Card -->
+
     <net.skyscanner.backpack.card.BpkCardView
         android:id="@+id/flightInfoCard"
         android:layout_width="0dp"
